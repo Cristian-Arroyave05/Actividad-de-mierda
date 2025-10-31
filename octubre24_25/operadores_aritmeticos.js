@@ -1,0 +1,10 @@
+let a= 10;
+let b= 3;
+console.log("Suma: " + (a + b));
+console.log("Resta: " + (a - b));
+console.log("Multiplicacion: " + (a * b));
+console.log("Divicion: " + (a / b));
+console.log("Modulo: " + (a % b));
+console.log("Exponente: " + (a ** b));
+console.log("Incremento: " + (++a));
+console.log("Decremento: " + (--b));
